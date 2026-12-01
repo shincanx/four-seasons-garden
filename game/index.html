@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kebun Empat Musim — Four Seasons Garden</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #2e4a1f;
+    min-height: 100%;
+    font-family: "Segoe UI", Verdana, sans-serif;
+  }
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 0;
+  }
+  canvas {
+    width: 1280px;
+    height: 720px;
+    max-width: 96vw;
+    max-height: 86vh;
+    aspect-ratio: 1280 / 720;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.45);
+    background: #a8d98a;
+    cursor: crosshair;
+  }
+  p.help {
+    color: #dcebb0;
+    font-size: 13px;
+    margin: 10px 0 0;
+    text-align: center;
+  }
+  p.help b { color: #ffd94d; }
+</style>
+</head>
+<body>
+<canvas id="garden" width="1280" height="720"></canvas>
+<p class="help">Klik benih lalu bedeng untuk menanam &nbsp;•&nbsp; <b>1</b> gembor &nbsp; <b>2</b> sekop &nbsp; <b>3</b> keranjang &nbsp;•&nbsp; <b>Spasi</b> akhiri hari &nbsp;•&nbsp; Hari Pasar tiap akhir musim bayar 1,5x</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
